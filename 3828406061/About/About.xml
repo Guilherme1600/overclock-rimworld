@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Overclock</name>
+  <author>soap</author>
+  <packageId>soap.overclock</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Tynan, you made an absolutely incredible game. It's also notoriously horribly optimized. 1.7 made some truly substantial improvements, but foundational parts of the code are still a mess.
+
+This mod makes RimWorld 1.7 tick faster without changing how the game plays. Every standard optimisation gives the same results vanilla would; they just get there with significantly less work.
+
+In testing, game ticks took about half as long: 2.5->1.1 ms on a 350-colonist vanilla save, and 3.7->1.6 ms with 21 other mods. The bigger and busier the colony, the more it helps.
+
+Vanilla behaviours, and what Overclock does
+- Map-wide work searches: when a pawn's nearby search for work comes up empty, vanilla falls back to scanning the whole map and checks whether each candidate is reachable before checking whether it's a valid job. Overclock swaps the two checks. Verified against vanilla on a 252-mod playthrough (about 250,000 candidates, no differences) and about 3.7x faster.
+- Hauling: vanilla checks every cell of every stockpile across the map one by one when choosing where an item goes, including full and blocked ones. Overclock skips cells no item can use, i.e already full of a stack or blocked.
+- Hauling to full storage: vanilla runs the whole stockpile search even when no better stockpile has room, finds nothing, and repeats it on the next scan. Overclock skips the search for those items until storage changes with a cache.
+- Reservations: vanilla keeps every reservation on the map in one list and scans all of it each time it asks "is this taken?", which happens *many* times PER TICK. (Why, Tynan????) Overclock looks them up by target instead. Brings cost per call from ~1.15 µs->~0.35 µs.
+- Beauty: vanilla re-adds the beauty of everything in ~230 cells around a pawn on every beauty update. (WHY, TYNAN???) Overclock remembers each cell's beauty with a cache until something there actually changes, or every 1,024 ticks if nothing does. Calls dropped from 7.06 million to 1.06 milion over the same benchmark with 0 mismatches against vanilla.
+- Mood: vanilla scans a pawn's whole thought list for each situational thought it refreshes, and copies colonist lists for the children and joyous-colonist mood checks. Overclock uses a lookup set and cached lists.
+- Animal and mech work: vanilla goes through every pawn in the faction and throws away the ones that aren't animals or mechs. Overclock only bothers to look at animals or mechs to begin with.
+- Feeding: vanilla rebuilds the list of hungry pawns on every feeding work search. Overclock builds it once per tick instead.
+- Colony-wide values: some, like Ideology's animal body size per colonist, walk every colonist and are asked for by every colonist, so cost grows with colonists squared. Overclock reuses the answer until a pawn arrives, leaves, dies or changes faction.
+- Pawns inside containers: vanilla walks through every container on the map each time it needs this list. Overclock remembers it until something that could hold a pawn actually moves.
+- Pawn movement: vanilla removes a pawn from its regions' lists and adds it back on every step, even when the regions are the same. Overclock skips that.
+- World pawns: every tick, vanilla runs each off-map pawn through up to 11 checks (quests, caravans, trade stock...) just to answer whether it is reserved by a quest. (WHY, TYNAN?????????) Overclock answers that question directly.
+- Ideology style dominance: vanilla recalculates a floor type's style value for every cell it scans. (?????????) Overclock calculates it once per floor type per scan.
+Experimental: parallel pawn ticks (off by default)
+Ticks pawns on several CPU cores at once instead of one after another. On a 350-colonist save it took the game from about 175 to 490 TPS on top of the optimisations above. Unlike everything else here it is not identical to vanilla: random outcomes (who gets the mental break, how a fight rolls) differ, but it otherwise largely doesn't affect the game at all. This multithreading is inspired by Rimthreaded but done in a way that should, in theory, be far better for compatibility with other mods, and it's natively compatible with Combat Extended.
+
+Extras
+- On-screen FPS and TPS counter showing current / average / target TPS. Inspired by the TPS/FPS mod.
+- Faster top speeds (optional): raise Superfast above vanilla's 6x and dev-mode Ultrafast above 15x in the mod settings, so a fast-ticking colony isn't held at the vanilla cap.
+- Built-in profiler: press Backslash (\) in-game to see what is taking tick time (rebindable under Keyboard config)
+
+Every optimisation can be turned off in the mod settings, with a hover description for each. Cache lifetimes can be adjusted under Advanced.
+
+Compatibility
+If another mod rewrites a method Overclock also changes, that optimisation steps aside for it and says so in the log, so mods keep working as their authors intended. Tested alongside MissileGirl, Performance Optimizer, Performance Esmolas, Common Sense, Pick Up and Haul, and Combat Extended. In my tests, best average TPS came from having only Overclock with multithreading enabled, at an average of 491 TPS. But TPS was still good with MissileGirl + Performance Optimizer + Performance Esmolas at 454 TPS, and nothing broke, so it can run alongside them safely, and those mods optimize very different things, which means they may show better performance gains in late-game colonies with a lot more things happening alongside Overclock.
+
+I cannot possibly test this mod alongside every popular mod on the workshop, but I will be running some heavily modded playthroughs with it soon. Report any conflicts or errors you run into to me.
+
+I have some ideas for further optimizations that I'll be working on in the near future.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>majorhoff.rimthreaded</li>
+    <li>boksu.rimthreadedttr</li>
+  </incompatibleWith>
+</ModMetaData>

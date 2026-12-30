@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Overclock.beautyCache.Label>Cached cell beauty</Overclock.beautyCache.Label>
+  <Overclock.beautyCache.Desc>Remembers each cell's beauty instead of re-adding ~230 cells on every beauty-need update.</Overclock.beautyCache.Desc>
+  <Overclock.candidatePrefilter.Label>Pre-filter animal/mech work candidates</Overclock.candidatePrefilter.Label>
+  <Overclock.candidatePrefilter.Desc>Animal and mech work looks only at animals or mechs, not every pawn in the faction.</Overclock.candidatePrefilter.Desc>
+  <Overclock.globalSearchCheapFirst.Label>Cheap-first global item search</Overclock.globalSearchCheapFirst.Label>
+  <Overclock.globalSearchCheapFirst.Desc>When a work search falls back to scanning the whole map, checks whether each item is a job before checking whether it is reachable. Verified against vanilla on a 250-mod list.</Overclock.globalSearchCheapFirst.Desc>
+  <Overclock.haulNoRoomSkip.Label>Skip hauling searches when storage is full</Overclock.haulNoRoomSkip.Label>
+  <Overclock.haulNoRoomSkip.Desc>Skips the stockpile cell search for item types that no better stockpile has room for.</Overclock.haulNoRoomSkip.Desc>
+  <Overclock.haulRoomFirst.Label>Check storage room before haul checks</Overclock.haulRoomFirst.Label>
+  <Overclock.haulRoomFirst.Desc>Hauling checks whether any storage has room for an item before checking whether the pawn can reserve and reach it.</Overclock.haulRoomFirst.Desc>
+  <Overclock.hungryPawnsMemo.Label>Reuse the hungry-pawn list within a tick</Overclock.hungryPawnsMemo.Label>
+  <Overclock.hungryPawnsMemo.Desc>Builds the hungry-pawn list once per tick instead of once per feeding work search.</Overclock.hungryPawnsMemo.Desc>
+  <Overclock.moodThoughtsFast.Label>Faster situational thought refresh</Overclock.moodThoughtsFast.Label>
+  <Overclock.moodThoughtsFast.Desc>Mood refreshes look situational thoughts up in a set instead of scanning the thought list.</Overclock.moodThoughtsFast.Desc>
+  <Overclock.parallelPawnTicks.Label>Parallel pawn ticks (experimental)</Overclock.parallelPawnTicks.Label>
+  <Overclock.parallelPawnTicks.Desc>Ticks pawns on several CPU cores at once. Much faster on big colonies, but not identical to vanilla: random outcomes differ and rare errors can appear in the log. Restart after changing.</Overclock.parallelPawnTicks.Desc>
+  <Overclock.regionMoveSkip.Label>Skip unchanged region updates when moving</Overclock.regionMoveSkip.Label>
+  <Overclock.regionMoveSkip.Desc>Leaves region lists alone when a pawn's step keeps it among the same regions.</Overclock.regionMoveSkip.Desc>
+  <Overclock.gasGridFast.Label>Skip empty cells when gas spreads</Overclock.gasGridFast.Label>
+  <Overclock.gasGridFast.Desc>Gas fading and spreading only visit cells that hold gas instead of walking the whole map. Matters most on large maps.</Overclock.gasGridFast.Desc>
+  <Overclock.iceSteadyFast.Label>Single temperature check for ice</Overclock.iceSteadyFast.Label>
+  <Overclock.iceSteadyFast.Desc>Water freezing and ice melting look up each cell's temperature once instead of twice. Matters most on large maps.</Overclock.iceSteadyFast.Desc>
+  <Overclock.reservationIndex.Label>Indexed reservation lookups</Overclock.reservationIndex.Label>
+  <Overclock.reservationIndex.Desc>Looks reservations up by target instead of scanning every reservation on the map.</Overclock.reservationIndex.Desc>
+  <Overclock.storageCellPrefilter.Label>Skip full stockpile areas when hauling</Overclock.storageCellPrefilter.Label>
+  <Overclock.storageCellPrefilter.Desc>Hauling skips stockpile cells that no item can use (full or blocked).</Overclock.storageCellPrefilter.Desc>
+  <Overclock.styleDominanceCache.Label>Faster Ideology style-dominance scan</Overclock.styleDominanceCache.Label>
+  <Overclock.styleDominanceCache.Desc>Ideology's style-dominance check skips things that can never have a style score (plants, rocks, plain walls).</Overclock.styleDominanceCache.Desc>
+  <Overclock.tickMemo.Label>Memoise colony-wide calculations</Overclock.tickMemo.Label>
+  <Overclock.tickMemo.Desc>Reuses colony-wide values (e.g. animal body size per colonist) until something they depend on changes.</Overclock.tickMemo.Desc>
+  <Overclock.unspawnedPawnsMemo.Label>Remember which pawns are inside containers</Overclock.unspawnedPawnsMemo.Label>
+  <Overclock.unspawnedPawnsMemo.Desc>Remembers which pawns are inside containers until something that could hold a pawn moves.</Overclock.unspawnedPawnsMemo.Desc>
+  <Overclock.worldPawnSuspendedFast.Label>Faster world-pawn suspension check</Overclock.worldPawnSuspendedFast.Label>
+  <Overclock.worldPawnSuspendedFast.Desc>Answers off-map pawns' per-tick "reserved by a quest?" check directly.</Overclock.worldPawnSuspendedFast.Desc>
+  <Overclock.colonyMoodChecksFast.Label>Faster colony-wide mood checks</Overclock.colonyMoodChecksFast.Label>
+  <Overclock.colonyMoodChecksFast.Desc>Children and joyous-colonist mood checks use cached colonist lists instead of copying them.</Overclock.colonyMoodChecksFast.Desc>
+  <Overclock.parallelPawnTicks.WowgagNote>WOWGAG's Performance Patch is active: it patches so much of the game that this mode runs slower than single-threaded and can log errors. Not recommended with it.</Overclock.parallelPawnTicks.WowgagNote>
+  <Overclock_SettingsOptimisations>Optimisations (apply instantly; toggle while the profiler is open to A/B test)</Overclock_SettingsOptimisations>
+  <Overclock_StatusUnavailable>[unavailable: {0}]</Overclock_StatusUnavailable>
+  <Overclock_StatusActive>[active]</Overclock_StatusActive>
+  <Overclock_StatusOff>[off]</Overclock_StatusOff>
+  <Overclock_ShowTps>Show FPS and TPS (now / average / target)</Overclock_ShowTps>
+  <Overclock_ShowTpsDesc>Shown above the time controls.</Overclock_ShowTpsDesc>
+  <Overclock_SuperfastSpeed>Superfast speed: {0}x ({1} TPS target, double when nothing is happening)</Overclock_SuperfastSpeed>
+  <Overclock_SuperfastSpeedDesc>Vanilla is 6x. Higher speeds run as fast as your PC can tick; if it can't keep up, FPS drops first. Danger still forces normal speed.</Overclock_SuperfastSpeedDesc>
+  <Overclock_UltrafastSpeed>Ultrafast speed (dev mode): {0}x ({1} TPS target)</Overclock_UltrafastSpeed>
+  <Overclock_UltrafastSpeedDesc>Vanilla is 15x. Only available with development mode on.</Overclock_UltrafastSpeedDesc>
+  <Overclock_Advanced>Advanced settings</Overclock_Advanced>
+  <Overclock_AdvancedDesc>How long cached values may be reused before they are recalculated anyway.</Overclock_AdvancedDesc>
+  <Overclock_Profiler>Profiler</Overclock_Profiler>
+  <Overclock_SamplingWindow>Sampling window: {0} game ticks</Overclock_SamplingWindow>
+  <Overclock_ByThingDef>Break down thing ticks by ThingDef</Overclock_ByThingDef>
+  <Overclock_ByThingDefDesc>Times every Thing.DoTick and groups it by def. Small extra overhead while the profiler is open.</Overclock_ByThingDefDesc>
+  <Overclock_DetailedTimers>Detailed timers (per tracker / comp / hediff / thought type)</Overclock_DetailedTimers>
+  <Overclock_DetailedTimersDesc>Hundreds of extra timers on per-pawn methods. Great for finding hotspots, but they inflate the totals a lot. Takes effect next time the profiler opens.</Overclock_DetailedTimersDesc>
+  <Overclock_HeavyTimers>Heavy timers (stat lookups, region rebuild checks)</Overclock_HeavyTimers>
+  <Overclock_HeavyTimersDesc>These are called thousands of times per tick, so timing them inflates the totals noticeably. Takes effect next time the profiler opens.</Overclock_HeavyTimersDesc>
+  <Overclock_OpenProfiler>Open profiler</Overclock_OpenProfiler>
+  <Overclock_TicksLabel>{0} ticks ({1} s of game time)</Overclock_TicksLabel>
+  <Overclock_AdvancedIntro>These caches refresh whenever the game reports a relevant change. The limits below only cap how long a change that slips past (usually one made by another mod) can go unnoticed. Higher is faster.</Overclock_AdvancedIntro>
+  <Overclock_CellBeautyAge>Cell beauty: {0}</Overclock_CellBeautyAge>
+  <Overclock_CellBeautyAgeDesc>A changed statue quality or item condition can take this long to affect beauty.</Overclock_CellBeautyAgeDesc>
+  <Overclock_ColonyValuesAge>Colony-wide values: {0}</Overclock_ColonyValuesAge>
+  <Overclock_ColonyValuesAgeDesc>For example the colony's animal body size per colonist used by Ideology's animal precepts.</Overclock_ColonyValuesAgeDesc>
+  <Overclock_ColonyMoodAge>Colony mood checks: {0}</Overclock_ColonyMoodAge>
+  <Overclock_ColonyMoodAgeDesc>The lists of children and joyous colonists used by mood thoughts.</Overclock_ColonyMoodAgeDesc>
+  <Overclock_ContainerPawnsAge>Pawns in containers: {0}</Overclock_ContainerPawnsAge>
+  <Overclock_ContainerPawnsAgeDesc>Pawns that are carried, in caskets, graves or transporters.</Overclock_ContainerPawnsAgeDesc>
+  <Overclock_ResetDefaults>Reset these to defaults</Overclock_ResetDefaults>
+  <Overclock_Paused>paused</Overclock_Paused>
+  <Overclock_TpsTip>Ticks per second: now / average over the last 30 s / target for this speed.</Overclock_TpsTip>
+  <Overclock_ProfilerCollecting>Collecting first sample: {0}/{1} ticks (unpause the game)</Overclock_ProfilerCollecting>
+  <Overclock_ProfilerShowSubsystems>Show subsystems</Overclock_ProfilerShowSubsystems>
+  <Overclock_ProfilerShowDefs>Show by ThingDef</Overclock_ProfilerShowDefs>
+  <Overclock_ProfilerSaveCsv>Save CSV</Overclock_ProfilerSaveCsv>
+  <Overclock_ProfilerSaved>Overclock profile saved: {0}</Overclock_ProfilerSaved>
+  <Overclock_ColSubsystem>Subsystem</Overclock_ColSubsystem>
+  <Overclock_ColPercentTick>% tick</Overclock_ColPercentTick>
+  <Overclock_ColCalls>calls</Overclock_ColCalls>
+  <Overclock_ColMaxMs>max ms</Overclock_ColMaxMs>
+  <Overclock_PerFrame>(per frame)</Overclock_PerFrame>
+  <Overclock_PerTick>(per tick)</Overclock_PerTick>
+  <Overclock_ThingDefOff>ThingDef breakdown is off (enable in mod settings, then reopen).</Overclock_ThingDefOff>
+  <Overclock_ColThingDef>ThingDef (class)</Overclock_ColThingDef>
+  <Overclock.parallelPawnTicks.Part.worldPawns.Label>World pawns</Overclock.parallelPawnTicks.Part.worldPawns.Label>
+  <Overclock.parallelPawnTicks.Part.worldPawns.Desc>Ticks pawns away from your maps (other factions' people, passing guests, kidnapped colonists) on several cores.</Overclock.parallelPawnTicks.Part.worldPawns.Desc>
+  <Overclock.parallelPawnTicks.Part.styleHelp.Label>Helpers: style scan</Overclock.parallelPawnTicks.Part.styleHelp.Label>
+  <Overclock.parallelPawnTicks.Part.styleHelp.Desc>Idle cores help the pawn that's checking its surroundings for Ideology style. Same result as one core.</Overclock.parallelPawnTicks.Part.styleHelp.Desc>
+  <Overclock.parallelPawnTicks.Part.workHelp.Label>Helpers: work search</Overclock.parallelPawnTicks.Part.workHelp.Label>
+  <Overclock.parallelPawnTicks.Part.workHelp.Desc>Idle cores check a pawn's next work types while it is still looking at earlier ones.</Overclock.parallelPawnTicks.Part.workHelp.Desc>
+  <Overclock_ParallelThreadsAuto>Worker threads: automatic ({0})</Overclock_ParallelThreadsAuto>
+  <Overclock_ParallelThreads>Worker threads: {0}</Overclock_ParallelThreads>
+  <Overclock_ParallelThreadsDesc>How many extra threads tick pawns. Takes effect after a restart. More is not always faster: on a 16-core CPU, 7, 11 and 15 ran a 350-colonist colony at the same speed, and 23 was slower.</Overclock_ParallelThreadsDesc>
+  <Overclock.specialStorageFastReject.Label>Skip stockpiles when looking for special storage</Overclock.specialStorageFastReject.Label>
+  <Overclock.specialStorageFastReject.Desc>Hauling's search for non-stockpile storage (graves, bookcases, outfit stands) looks only at those, not at every stockpile and shelf.</Overclock.specialStorageFastReject.Desc>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <KeyBindingDef>
+    <defName>Overclock_ToggleProfiler</defName>
+    <label>toggle Overclock profiler</label>
+    <category>Development</category>
+    <defaultKeyCodeA>Backslash</defaultKeyCodeA>
+  </KeyBindingDef>
+</Defs>

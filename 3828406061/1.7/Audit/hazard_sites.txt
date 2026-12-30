@@ -1,0 +1,262 @@
+RimWorld.QuestUtility|GetExtraFactionsFromQuestParts|Verse.Pawn;System.Collections.Generic.List`1[[RimWorld.ExtraFaction, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];RimWorld.Quest|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:List`1.Add on Field
+Verse.ThingOwnerUtility|GetAllThingsRecursively|Verse.Map;Verse.ThingRequest;System.Collections.Generic.List`1[[Verse.Thing, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];System.Boolean;System.Predicate`1[[Verse.IThingHolder, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];System.Boolean|StaticWrite|2|-1|StaticWrite:List`1.Clear on static
+Verse.ThingOwnerUtility|AppendThingHoldersFromThings|System.Collections.Generic.List`1[[Verse.IThingHolder, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];System.Collections.Generic.IList`1[[Verse.Thing, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|StaticWrite|2|-1|StaticWrite:List`1.Add on arg0/this
+Verse.Map|GetChildHolders|System.Collections.Generic.List`1[[Verse.IThingHolder, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|StaticWrite|2|-1|StaticWrite:List`1.Add on arg1
+Verse.ThingOwnerUtility|GetAllThingsRecursively|Verse.IThingHolder;System.Collections.Generic.List`1[[Verse.Thing, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];System.Boolean;System.Predicate`1[[Verse.IThingHolder, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|StaticWrite|4|-1|StaticWrite:List`1.Clear on arg1 ;; StaticWrite:List`1.AddRange on arg1
+RimWorld.MutantDef|get_DisabledWorkTypes||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.Pawn|<GetDisabledWorkTypes>g__FillList|375_0|System.Collections.Generic.List`1[[Verse.WorkTypeDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];Verse.Pawn+<>c__DisplayClass375_0&|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on arg1
+RimWorld.Pawn_StoryTracker|get_AllBackstories||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.BackstoryDef|get_DisabledWorkTypes||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.Pawn_GeneTracker|get_GenesListForReading||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.AddRange on Field
+Verse.PawnRenderTree|SetDirty||SharedCollectionMutation|6|-1|SharedCollectionMutation:Dictionary`2.Clear on Field ;; SharedCollectionMutation:List`1.Clear on Field ;; SharedObjectWrite:initobj on arg0/this
+RimWorld.PawnOverlayDrawer|ClearCache||SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Clear on Field
+RimWorld.PortraitsCache|SetDirty|Verse.Pawn|SharedCollectionMutation|4|-1|SharedCollectionMutation:Dictionary`2.Remove on Unknown ;; SharedCollectionMutation:Dictionary`2.Add on Unknown
+Verse.GlobalTextureAtlasManager|TryMarkPawnFrameSetDirty|Verse.Pawn|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Field
+Verse.ThreadLocalDeepProfiler|Start|System.String|SharedCollectionMutation|2|-1|SharedCollectionMutation:Stack`1.Push on Field
+Verse.ThreadLocalDeepProfiler|End||SharedCollectionMutation|2|-1|SharedCollectionMutation:Stack`1.Pop on Field
+Verse.ThreadLocalDeepProfiler+Watcher|AddChildResult|Verse.ThreadLocalDeepProfiler+Watcher|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.GenText|TryGetSeparatedValues|System.String;System.Char;System.String[]&|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Unknown
+Verse.LanguageWordInfo|RegisterLut|System.String|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Add on Field
+Verse.DefMap`2[[Verse.PawnCapacityDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[Verse.PawnCapacitiesHandler+CacheElement, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|.ctor||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.Effecter|.ctor|Verse.EffecterDef|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.CompForbiddable|UpdateOverlayHandle||SharedObjectWrite|2|-1|SharedObjectWrite:CompForbiddable.overlayHandle on arg0/this
+Verse.ThingOwner`1|Remove|Verse.Thing|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on Field
+Verse.ReachabilityCache|ClearFor|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Remove on Field
+Verse.AI.Pawn_PathFollower|StopDead||SharedObjectWrite|2|-1|SharedObjectWrite:Pawn_PathFollower.nextCell on arg0/this
+Verse.AI.JobQueue|Clear|Verse.Pawn;System.Boolean|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.set_Item on Field ;; SharedCollectionMutation:List`1.Clear on Field
+Verse.Building|Destroy|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+Verse.UnfinishedThing|Destroy|Verse.DestroyMode|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Clear on Field
+RimWorld.MinifiedThing|Destroy|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.Building_FleshSack|Destroy|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.Jetter|Destroy|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.PitGate|Destroy|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.Skyfaller|Destroy|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+Verse.AI.Group.Lord|Notify_PawnLost|Verse.Pawn;Verse.AI.Group.PawnLostCondition;System.Nullable`1[[Verse.DamageInfo, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedObjectWrite|2|-1|SharedObjectWrite:Lord.numPawnsLostViolently on arg0/this
+Verse.AI.Group.LordManager|RemoveLord|Verse.AI.Group.Lord|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.SignalManager|DeregisterReceiver|RimWorld.ISignalReceiver|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.SignalManager|SendSignal|RimWorld.Signal|SharedObjectWrite|4|-1|SharedObjectWrite:SignalManager.signalsThisFrame on arg0/this ;; UnknownTarget:208 overrides of RimWorld.ISignalReceiver.Notify_SignalReceived
+Verse.MapPawns+FactionDictionary|GetPawnList|RimWorld.Faction|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.set_Item on Field
+Verse.MapPawns|DeRegisterPawn|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+Verse.PawnDestinationReservationManager|GetPawnDestinationSetFor|RimWorld.Faction|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Add on Field
+Verse.PawnDestinationReservationManager|ReleaseAllClaimedBy|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.set_Item on Field
+Verse.GenCollection|RemoveLast|System.Collections.Generic.List`1[[Verse.PawnDestinationReservationManager+PawnDestinationReservation, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on arg0/this
+Verse.DesignationManager|TryGetCellDesignations|Verse.IntVec3;System.Collections.Generic.List`1[[Verse.Designation, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]&;System.Boolean|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Field
+Verse.DesignationManager|RemoveDesignation|Verse.Designation|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Unknown ;; SharedCollectionMutation:Dictionary`2.Remove on Field
+RimWorld.Pawn_DraftController|set_Drafted|System.Boolean|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.SituationalThoughtHandler|Notify_SituationalThoughtsDirty||SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:Dictionary`2.Clear on Field
+RimWorld.Pawn_RopeTracker|BreakRopeWithRoper||SharedObjectWrite|2|-1|SharedObjectWrite:Pawn_RopeTracker.ropedTo on arg0/this
+RimWorld.ListerBuildingsRepairable|ListFor|RimWorld.Faction|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Add on Field
+RimWorld.ListerBuildingsRepairable|HashSetFor|RimWorld.Faction|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Add on Field
+RimWorld.ListerBuildingWithTagInProximity|Notify_BuildingDeSpawned|Verse.Building|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Clear on Field
+Verse.ListerBuildings|Remove|Verse.Building|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedCollectionMutation:HashSet`1.Remove on Field
+Verse.MapDrawer|MapMeshDirty|Verse.IntVec3;System.UInt64;System.Boolean;System.Boolean|SharedObjectWrite|4|-1|SharedObjectWrite:Section.dirtyFlags on Unknown ;; SharedObjectWrite:MapDrawer.globalDirtyFlags on arg0/this
+RimWorld.WealthWatcher|ForceRecount|System.Boolean|SharedObjectWrite|10|-1|SharedObjectWrite:WealthWatcher.wealthBuildings on arg0/this ;; SharedObjectWrite:WealthWatcher.totalHealth on arg0/this ;; SharedObjectWrite:WealthWatcher.wealthPawns on arg0/this ;; SharedObjectWrite:WealthWatcher.wealthItems on arg0/this ;; SharedObjectWrite:WealthWatcher.wealthFloorsOnly on arg0/this
+Verse.HediffSet|CacheMissingPartsCommonAncestors||SharedCollectionMutation|10|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:Queue`1.Clear on Field ;; SharedCollectionMutation:Queue`1.Enqueue on Field ;; SharedCollectionMutation:Queue`1.Dequeue on Field ;; SharedCollectionMutation:List`1.Add on Field
+RimWorld.Pawn_RoyaltyTracker|FindFactionTitleIndex|RimWorld.Faction;System.Boolean|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.Def|get_LabelCap||SharedObjectWrite|2|-1|SharedObjectWrite:Def.cachedLabelCap on arg0/this
+Verse.ResearchProjectDef|get_LabelCap||SharedObjectWrite|2|-1|SharedObjectWrite:Def.cachedLabelCap on arg0/this
+RimWorld.ThoughtDef|get_LabelCap||SharedObjectWrite|2|-1|SharedObjectWrite:Def.cachedLabelCap on arg0/this
+RimWorld.Thought_MemorySocialCumulative|TryMergeWithExistingMemory|System.Boolean&|SharedObjectWrite|2|-1|SharedObjectWrite:Thought_MemorySocial.opinionOffset on Unknown
+RimWorld.MemoryThoughtHandler|TryGainMemory|RimWorld.Thought_Memory;Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.MemoryThoughtHandler|RemoveMemory|RimWorld.Thought_Memory|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+Verse.LookTargets|AppendThingTargets|System.Collections.Generic.IEnumerable`1[[Verse.Pawn, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.Letter|set_Label|Verse.TaggedString|SharedObjectWrite|2|-1|SharedObjectWrite:Letter.label on arg0/this
+Verse.ChoiceLetter|set_Text|Verse.TaggedString|SharedObjectWrite|2|-1|SharedObjectWrite:ChoiceLetter.text on arg0/this
+Verse.LetterStack|ReceiveLetter|Verse.Letter;System.String;System.Int32;System.Boolean|SharedCollectionMutation|6|-1|SharedCollectionMutation:List`1.Add on Field ;; UnsafeApi:Sound ;; UnsafeApi:Unity/engine API Time.get_time
+Verse.TickManager|TogglePaused||UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+Verse.TimeSlower|SignalForceNormalSpeedShort||SharedObjectWrite|2|-1|SharedObjectWrite:TimeSlower.forceNormalSpeedUntil on arg0/this
+RimWorld.Archive|Add|RimWorld.IArchivable|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.GenCollection|SortBy|System.Collections.Generic.List`1[[RimWorld.IArchivable, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];System.Func`2[[RimWorld.IArchivable, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Sort on arg0/this
+RimWorld.OverlayDrawer|DisposeHandle|Verse.Thing|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Remove on Field
+Verse.ListerThings|Remove|Verse.Thing|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedObjectWrite:indirect store on Unknown
+Verse.TooltipGiverList|Notify_ThingDespawned|Verse.Thing|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+Verse.LinkGrid|Notify_LinkerCreatedOrDestroyed|Verse.Thing|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Field
+Verse.DynamicDrawManager|DeRegisterDrawable|Verse.Thing|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+Verse.PhysicalInteractionReservationManager|ReleaseAllForTarget|Verse.LocalTargetInfo|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAll on Field
+Verse.AI.EnrouteManager|Notify_ContainerDespawned|RimWorld.IHaulEnroute|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedCollectionMutation:Dictionary`2.Remove on Field
+RimWorld.HaulDestinationManager|RemoveHaulDestination|RimWorld.IHaulDestination|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.HaulDestinationManager|RemoveHaulSource|RimWorld.IHaulSource|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.CompHibernatable|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.PowerNetManager|Notify_TransmitterDespawned|RimWorld.CompPower|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.PowerNetManager|Notify_ConnectorDespawned|RimWorld.CompPower|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.CompPowerPlant|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompPowerPlantWind|PostDeSpawn|Verse.Map;Verse.DestroyMode|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; UnsafeApi:Sound
+RimWorld.CompAffectedByFacilities|UnlinkAll||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Clear on Field
+RimWorld.CompAmbientSound|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompAssignableToPawn|TryUnassignPawn|Verse.Pawn;System.Boolean;System.Boolean|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedCollectionMutation:List`1.Add on Field
+RimWorld.CompAssignableToPawn_Throne|TryUnassignPawn|Verse.Pawn;System.Boolean;System.Boolean|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.CompAssignableToPawn_Bed|TryUnassignPawn|Verse.Pawn;System.Boolean;System.Boolean|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.CompBiosculpterPod|EjectContents|System.Boolean;System.Boolean;Verse.Map|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.BreakdownManager|Deregister|RimWorld.CompBreakdownable|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedCollectionMutation:HashSet`1.Remove on Field
+RimWorld.CompDryadHealingPod|<PostDeSpawn>b__2_0|Verse.Thing;System.Int32|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompDryadCocoon|<PostDeSpawn>b__5_0|Verse.Thing;System.Int32|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompExplosive|EndWickSustainer||UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompFacility|PostDeSpawn|Verse.Map;Verse.DestroyMode|SharedCollectionMutation|4|-1|SharedCollectionMutation:HashSet`1.Clear on Field ;; SharedCollectionMutation:HashSet`1.Add on Field
+RimWorld.CompFacility|UnlinkAll||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Clear on Field
+RimWorld.CompFleshmass|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.GatherSpotLister|RegisterDeactivated|RimWorld.CompGatherSpot|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.CompGenepackContainer|PostDeSpawn|Verse.Map;Verse.DestroyMode|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Clear on Field
+RimWorld.CompMoteEmitterProximityScan|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompProjectileInterceptor|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompShipLandingBeacon|RemoveArea|RimWorld.ShipLandingArea|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.StudyManager|UpdateStudiableCache|Verse.Thing;Verse.Map|SharedCollectionMutation|8|-1|SharedCollectionMutation:Dictionary`2.Add on Field ;; SharedCollectionMutation:HashSet`1.Add on Unknown ;; SharedCollectionMutation:HashSet`1.Remove on Unknown ;; SharedCollectionMutation:Dictionary`2.Remove on Field
+RimWorld.CompTerrainPumpDry|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompTransporter|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.Gene_Deathrest|Notify_BoundBuildingDeSpawned|Verse.Thing|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.CompDeathrestBindable|PostDeSpawn|Verse.Map;Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+MechanitorUtility|GetMechsInAssignedOrder|Verse.Pawn;System.Collections.Generic.List`1[[Verse.Pawn, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]&|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Unknown
+Verse.PawnDestinationReservationManager|ReleaseAllObsoleteClaimedBy|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.set_Item on Field
+Verse.AI.ReservationManager|ReleaseAllClaimedBy|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on Field
+Verse.AI.ThingCountTracker|ReleaseFor|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on Unknown
+Verse.AI.EnrouteManager|ReleaseAllClaimedBy|Verse.Pawn|SharedCollectionMutation|4|-1|SharedCollectionMutation:Dictionary`2.Remove on Field ;; SharedCollectionMutation:List`1.RemoveAt on Field
+Verse.PhysicalInteractionReservationManager|ReleaseAllClaimedBy|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on Field
+Verse.AI.AttackTargetReservationManager|ReleaseAllClaimedBy|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on Field
+Verse.Pawn|DeSpawn|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+Verse.Explosion|DeSpawn|Verse.DestroyMode|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:HashSet`1.Clear on Field
+RimWorld.Building_Bed|DeSpawn|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.Building_BioferriteHarvester|DeSpawn|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.Building_GravEngine|DeSpawn|Verse.DestroyMode|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Clear on Field
+RimWorld.Building_MechCharger|DeSpawn|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.Fire|DeSpawn|Verse.DestroyMode|UnsafeApi|2|-1|UnsafeApi:Sound
+Verse.Thing|set_Rotation|Verse.Rot4|SharedObjectWrite|2|-1|SharedObjectWrite:Thing.rotationInt on arg0/this
+Verse.Thing|set_Position|Verse.IntVec3|SharedObjectWrite|2|-1|SharedObjectWrite:Thing.positionInt on arg0/this
+Verse.Explosion|SpawnSetup|Verse.Map;System.Boolean|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:HashSet`1.Clear on Field
+Verse.Mote|SpawnSetup|Verse.Map;System.Boolean|UnsafeApi|4|-1|UnsafeApi:Unity/engine API Time.get_realtimeSinceStartup ;; SharedObjectWrite:Mote.exactPosition on arg0/this
+Verse.MoteAttached|SpawnSetup|Verse.Map;System.Boolean|SharedObjectWrite|2|-1|SharedObjectWrite:Mote.exactPosition on arg0/this
+Verse.MoteThrownAttached|SpawnSetup|Verse.Map;System.Boolean|SharedObjectWrite|4|-1|SharedObjectWrite:MoteThrownAttached.attacheeLastPosition on arg0/this ;; SharedObjectWrite:Mote.exactPosition on arg0/this
+Verse.Thing|SpawnSetup|Verse.Map;System.Boolean|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.Building_TrapDamager|SpawnSetup|Verse.Map;System.Boolean|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.Flood|SpawnSetup|Verse.Map;System.Boolean|SharedObjectWrite|4|-1|SharedObjectWrite:array element on Field ;; SharedCollectionMutation:HashSet`1.Add on Unknown
+RimWorld.Tornado|SpawnSetup|Verse.Map;System.Boolean|SharedObjectWrite|2|-1|SharedObjectWrite:Tornado.realPosition on arg0/this
+RimWorld.PitGate|SpawnSetup|Verse.Map;System.Boolean|UnsafeApi|2|-1|UnsafeApi:Sound
+Verse.EdificeGrid|DeRegister|Verse.Building|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Field
+Verse.FloodFillerFog|FloodUnfog|Verse.IntVec3;Verse.Map|SharedObjectWrite|2|-1|SharedObjectWrite:initobj on Field
+Verse.RoofGrid|SetRoof|Verse.IntVec3;Verse.RoofDef|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Field
+Verse.RoofCollapseBuffer|MarkToCollapse|Verse.IntVec3|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.ListerArtificialBuildingsForMeditation|Notify_BuildingDeSpawned|Verse.Building|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Clear on Field
+RimWorld.ListerBuldingOfDefInProximity|Notify_BuildingDeSpawned|Verse.Building|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Clear on Field
+Verse.GlowGrid|DeregisterTerrain|Verse.IntVec3|SharedCollectionMutation|2|-1|SharedCollectionMutation:HashSet`1.Remove on Field
+Verse.TerrainGrid|SetTempTerrain|Verse.IntVec3;Verse.TerrainDef|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Field
+Verse.GlowGrid|RegisterTerrain|Verse.IntVec3|SharedCollectionMutation|2|-1|SharedCollectionMutation:HashSet`1.Add on Field
+Verse.TerrainGrid|RemoveTempTerrain|Verse.IntVec3;System.Boolean;System.Boolean|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Field
+Verse.TerrainGrid|SetFoundation|Verse.IntVec3;Verse.TerrainDef|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Field
+Verse.TerrainGrid|SetTerrain|Verse.IntVec3;Verse.TerrainDef|SharedObjectWrite|6|-1|SharedObjectWrite:array element on Field ;; SharedCollectionMutation:HashSet`1.Remove on Field ;; SharedCollectionMutation:HashSet`1.Add on Field
+RimWorld.TransportShip|ForceJob_DelayCurrent|RimWorld.ShipJob|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Insert on Field
+Verse.LookTargets|.ctor|Verse.Thing|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.CompLaunchable|Notify_FuelingPortSourceDeSpawned||UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.RelationshipRecords|CreateRecord|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Add on Field
+RimWorld.Pawn_RelationsTracker|ElevateToVirtualRelation|RimWorld.DirectPawnRelation|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Add on Field ;; SharedCollectionMutation:List`1.Remove on Field
+RimWorld.RelationshipRecord|AddReference|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:HashSet`1.Add on Field
+RimWorld.RelationshipRecord|RemoveReference|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:HashSet`1.Remove on Field
+RimWorld.Pawn_RelationsTracker|CleanupVirtualRelationReferences||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Clear on Field
+RimWorld.Pawn_RelationsTracker|TryRemoveDirectRelation|RimWorld.PawnRelationDef;Verse.Pawn|SharedCollectionMutation|6|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedCollectionMutation:HashSet`1.Remove on Field ;; SharedCollectionMutation:List`1.RemoveAt on Field
+Verse.PlayLog|RemoveEntry|Verse.LogEntry|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+Verse.Battle|Notify_PawnDiscarded|Verse.Pawn;System.Boolean|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.RemoveAt on Field ;; SharedCollectionMutation:HashSet`1.Remove on Field
+RimWorld.TaleManager|RemoveTale|RimWorld.Tale|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.QuestPart_Choice|Notify_PawnDiscarded|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on Field
+RimWorld.CompAssignableToPawn|ForceRemovePawn|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+Verse.Hediff_DeathRefusal|Notify_PawnCorpseDestroyed||UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.Filth|ThickenFilth||SharedObjectWrite|2|-1|SharedObjectWrite:Filth.thickness on arg0/this
+RimWorld.FilthMonitor|Notify_FilthSpawned||StaticWrite|2|-1|StaticWrite:FilthMonitor.filthSpawned
+Verse.DebugCellDrawer|FlashCell|Verse.IntVec3;System.Single;System.String;System.Int32|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.Thing|TryAbsorbStack|Verse.Thing;System.Boolean|SharedObjectWrite|2|-1|SharedObjectWrite:Thing.stackCount on arg1
+Verse.GenCollection+<InRandomOrder>d__9`1[[Verse.IntVec3, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|MoveNext||SharedCollectionMutation|6|-1|SharedCollectionMutation:ICollection`1.Clear on Field ;; SharedCollectionMutation:ICollection`1.Add on Field ;; SharedCollectionMutation:IList`1.set_Item on Field
+Verse.GenDrop|TryDropSpawn|Verse.Thing;Verse.IntVec3;Verse.Map;Verse.ThingPlaceMode;Verse.Thing&;System.Action`2[[Verse.Thing, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];System.Predicate`1[[Verse.IntVec3, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];System.Boolean|UnsafeApi|2|-1|UnsafeApi:Sound
+RimWorld.CompExplosive|AddThingsIgnoredByExplosion|System.Collections.Generic.List`1[[Verse.Thing, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.AddRange on Field
+RimWorld.CompNociosphere|Notify_KilledLeavingsLeft|System.Collections.Generic.List`1[[Verse.Thing, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:List`1.AddRange on Field
+RimWorld.CompObelisk_ExplodingSpawner|Notify_KilledLeavingsLeft|System.Collections.Generic.List`1[[Verse.Thing, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:List`1.AddRange on Field
+Verse.AI.ReservationManager|ReleaseAllForTarget|Verse.Thing|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on Field
+Verse.AI.AttackTargetReservationManager|ReleaseAllForTarget|Verse.AI.IAttackTarget|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAll on Field
+RimWorld.ThoughtDef|get_Icon||UnsafeApi|2|-1|UnsafeApi:Unity/engine API Texture.op_Equality
+Verse.ContentFinder`1[[UnityEngine.Texture2D, UnityStubs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]|Get|System.String;System.Boolean|UnsafeApi|2|-1|UnsafeApi:Unity/engine API Resources.Load
+Verse.ContentFinder`1[[UnityEngine.Texture2D, UnityStubs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]|TryFindAssetInModBundlesUncached|System.String|UnsafeApi|2|-1|UnsafeApi:Unity/engine API AssetBundle.LoadAsset
+Verse.ContentFinder`1[[UnityEngine.Texture2D, UnityStubs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]|TryFindAssetInModBundles|System.String|StaticWrite|6|-1|StaticWrite:Dictionary`2.Clear on static ;; StaticWrite:ContentFinder`1.bundleAssetCacheStamp ;; StaticWrite:Dictionary`2.set_Item on static
+RimWorld.Thought|get_Icon||UnsafeApi|2|-1|UnsafeApi:Unity/engine API Texture.op_Inequality
+Verse.MaterialPool|MatFrom|Verse.MaterialRequest|UnsafeApi|18|-1|UnsafeApi:Unity/engine API Texture.op_Equality ;; UnsafeApi:Unity/engine API Texture.op_Inequality ;; UnsafeApi:Unity/engine API Object.get_name ;; UnsafeApi:Unity/engine API Object.set_name ;; UnsafeApi:Unity/engine API Material.set_mainTexture ;; UnsafeApi:Unity/engine API Material.set_color
+Verse.ShaderUtility|SupportsMaskTex|UnityEngine.Shader|UnsafeApi|4|-1|UnsafeApi:Unity/engine API Shader.GetPropertyCount ;; UnsafeApi:Unity/engine API Shader.GetPropertyNameId
+Verse.MaterialAllocator|Create|UnityEngine.Shader|UnsafeApi|4|-1|UnsafeApi:Unity/engine API Material..ctor ;; UnsafeApi:Unity/engine API Material.CreateDeferred
+Verse.MaterialAllocator+<>c__DisplayClass6_0|<Create>b__0||UnsafeApi|2|-1|UnsafeApi:Unity/engine API Material..ctor
+Verse.MaterialAllocator|TryReport||StaticWrite|2|-1|StaticWrite:MaterialAllocator.nextWarningThreshold
+Verse.ShaderParameter|Apply|UnityEngine.Material|UnsafeApi|8|-1|UnsafeApi:Unity/engine API Material.SetFloat ;; UnsafeApi:Unity/engine API Material.SetVector ;; UnsafeApi:Unity/engine API Texture.op_Equality ;; UnsafeApi:Unity/engine API Material.SetTexture
+RimWorld.MoteBubble|SetupMoteBubble|UnityEngine.Texture2D;Verse.Pawn;System.Nullable`1[[UnityEngine.Color, UnityStubs, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]|UnsafeApi|4|-1|UnsafeApi:Unity/engine API MaterialPropertyBlock..ctor ;; UnsafeApi:Unity/engine API MaterialPropertyBlock.SetColor
+Verse.Mote|Attach|Verse.TargetInfo|SharedObjectWrite|2|-1|SharedObjectWrite:Mote.link1 on arg0/this
+RimWorld.Precept_RoleMulti|RecacheActivity||SharedCollectionMutation|6|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:List`1.Add on Field ;; SharedCollectionMutation:List`1.Remove on Field
+RimWorld.Precept_RoleMulti|Unassign|Verse.Pawn;System.Boolean|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedCollectionMutation:List`1.Add on Field
+RimWorld.Precept_Role|Notify_PawnUnassigned|Verse.Pawn|UnsafeApi|4|-1|UnsafeApi:UI Messages.Message ;; UnsafeApi:Sound
+RimWorld.Precept_RoleMulti|Assign|Verse.Pawn;System.Boolean|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedCollectionMutation:List`1.Add on Field
+RimWorld.IdeoDevelopmentTracker|TryAddDevelopmentPoints|System.Int32|SharedObjectWrite|2|-1|SharedObjectWrite:IdeoDevelopmentTracker.points on arg0/this
+RimWorld.PreceptComp_DevelopmentPoints|Notify_HistoryEvent|RimWorld.HistoryEvent;RimWorld.Precept|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+Verse.DefMap`2[[RimWorld.HistoryEventDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[RimWorld.HistoryEventsManager+HistoryEventRecords, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|set_Item|RimWorld.HistoryEventDef;RimWorld.HistoryEventsManager+HistoryEventRecords|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.set_Item on Field
+RimWorld.HistoryEventsManager|RecordEvent|RimWorld.HistoryEvent;System.Boolean|SharedCollectionMutation|6|-1|SharedCollectionMutation:List`1.Add on Field ;; SharedCollectionMutation:List`1.RemoveRange on Field ;; SharedCollectionMutation:Dictionary`2.Add on Field
+Verse.DefMap`2[[RimWorld.HistoryEventDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[RimWorld.HistoryEventsManager+HistoryEventRecords, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|.ctor||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.LordJob_MechanoidDefendBase|OnDefeat||UnsafeApi|4|-1|UnsafeApi:UI Messages.Message ;; UnsafeApi:Sound
+RimWorld.BillStack|Clear||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Clear on Field
+Verse.AI.AttackTargetsCache|DeregisterTarget|Verse.AI.IAttackTarget|SharedCollectionMutation|4|-1|SharedCollectionMutation:HashSet`1.Remove on Field ;; SharedCollectionMutation:HashSet`1.Remove on Unknown
+Verse.AI.AttackTargetsCache|RegisterTarget|Verse.AI.IAttackTarget|SharedCollectionMutation|6|-1|SharedCollectionMutation:HashSet`1.Add on Field ;; SharedCollectionMutation:Dictionary`2.Add on Field ;; SharedCollectionMutation:HashSet`1.Add on Unknown
+RimWorld.Pawn_IdeoTracker|SetIdeo|RimWorld.Ideo|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Remove on Field ;; SharedCollectionMutation:List`1.Add on Field
+RimWorld.Pawn_GuestTracker|Notify_WardensOfIdeoLost|RimWorld.Ideo|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.RitualObligationTrigger_Scarification|Recache||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAll on Field
+RimWorld.UniqueIDsManager|GetNextID|System.Int32&|SharedObjectWrite|2|-1|SharedObjectWrite:indirect store on arg0/this
+RimWorld.Precept_Ritual|AddObligation|RimWorld.RitualObligation|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.LookTargets|op_Implicit|Verse.TargetInfo|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.RitualObligation|get_LetterText||SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:List`1.Add on Field
+RimWorld.RitualObligationTrigger_Blinding|Recache||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAll on Field
+RimWorld.FactionIdeosTracker|RecalculateIdeosBasedOnPlayerPawns||SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:List`1.Add on Field
+RimWorld.Pawn_RelationsTracker|AddDirectRelation|RimWorld.PawnRelationDef;Verse.Pawn|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Add on Field ;; SharedCollectionMutation:HashSet`1.Add on Field
+Verse.Hediff_Labor|PreRemoved||UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+Verse.Pawn_HealthTracker|RemoveHediff|Verse.Hediff|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+Verse.HediffSet|DirtyCache||SharedObjectWrite|4|-1|SharedObjectWrite:initobj on arg0/this ;; SharedCollectionMutation:Dictionary`2.Clear on Field
+RimWorld.Pawn_NeedsTracker|AddNeed|RimWorld.NeedDef|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.Pawn_NeedsTracker|RemoveNeed|RimWorld.NeedDef|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Remove on Field
+RimWorld.ChoiceLetter_BabyToChild|Start||SharedObjectWrite|4|-1|SharedObjectWrite:ChoiceLetter_BabyToChild.ChoseColonistLabel on arg0/this ;; SharedObjectWrite:ChoiceLetter_BabyToChild.ChoseSlaveLabel on arg0/this
+RimWorld.Pawn_TimetableTracker|.ctor|Verse.Pawn|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.Pawn_PlayerSettings|Notify_FactionChanged||SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Clear on Field
+Verse.DefMap`2[[RimWorld.TrainableDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]|.ctor||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.DefMap`2[[RimWorld.TrainableDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]|.ctor||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+RimWorld.NameGenerator|GenerateName|Verse.RulePackDef;System.Predicate`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];System.Boolean;System.String;System.String;System.Collections.Generic.List`1[[Verse.Grammar.Rule, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Add on Unknown ;; SharedCollectionMutation:List`1.AddRange on Unknown
+Verse.RulePackDef|get_RulesPlusIncludes||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.AddRange on Field
+Verse.RulePackDef|get_UntranslatedRulesPlusIncludes||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.AddRange on Field
+Verse.SimpleLinearPool`1[[System.Collections.Generic.List`1[[Verse.Grammar.GrammarResolver+RuleEntry, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]|Get||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.Grammar.GrammarResolver|AddRule|Verse.Grammar.Rule|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Unknown ;; SharedCollectionMutation:List`1.Add on Unknown
+Verse.Grammar.RulePack|get_Rules||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.AddRange on Field
+Verse.Grammar.RulePack|get_UntranslatedRules||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.AddRange on Field
+Verse.Grammar.GrammarResolver|ResolveUnsafe|System.String;Verse.Grammar.GrammarRequest;System.Boolean&;System.String;System.Boolean;System.Boolean;System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];System.Boolean|StaticWrite|2|-1|StaticWrite:GrammarResolver.loopCount
+Verse.Grammar.GrammarResolver|TryResolveRecursive|Verse.Grammar.GrammarResolver+RuleEntry;System.Int32;System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];System.String&;System.Boolean;System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];Verse.Grammar.GrammarRequest+ICustomizer|StaticWrite|4|-1|StaticWrite:GrammarResolver.loopCount ;; SharedObjectWrite:RuleEntry.uses on Unknown
+Verse.GenCollection|Increment|System.Collections.Generic.Dictionary`2[[Verse.Grammar.Rule, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];Verse.Grammar.Rule|SharedCollectionMutation|4|-1|SharedCollectionMutation:Dictionary`2.TryAdd on arg0/this ;; SharedCollectionMutation:Dictionary`2.set_Item on arg0/this
+Verse.GenText|CapitalizeFirstLetterAfterSeparator|System.String;System.String|SharedObjectWrite|2|-1|SharedObjectWrite:array element on Unknown
+Verse.GenList|Shuffle|System.Collections.Generic.IList`1[[Verse.NameTriple, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|2|-1|SharedCollectionMutation:IList`1.set_Item on arg0/this
+Verse.PawnTweener|PreDrawPosCalculation||SharedObjectWrite|4|-1|SharedObjectWrite:PawnTweener.tweenedPos on arg0/this ;; SharedObjectWrite:PawnTweener.lastTickSpringPos on arg0/this
+Verse.PawnTweener|TweenedPosRoot||SharedObjectWrite|2|-1|SharedObjectWrite:PawnTweener.lastOffset on arg0/this
+Verse.PawnTweener|ResetTweenedPosToRoot||SharedObjectWrite|4|-1|SharedObjectWrite:PawnTweener.tweenedPos on arg0/this ;; SharedObjectWrite:PawnTweener.lastTickSpringPos on arg0/this
+Verse.CameraDriver|get_CurrentViewRect||UnsafeApi|4|-1|UnsafeApi:Unity/engine API Time.get_frameCount ;; StaticWrite:CameraDriver.lastViewRectGetFrame
+Verse.CameraDriver|get_MyCamera||UnsafeApi|2|-1|UnsafeApi:Unity/engine API Component.GetComponent
+Verse.CameraDriver|get_CurrentRealPosition||UnsafeApi|4|-1|UnsafeApi:Unity/engine API Component.get_transform ;; UnsafeApi:Unity/engine API Transform.get_position
+Verse.Mote|set_Scale|System.Single|SharedObjectWrite|2|-1|SharedObjectWrite:Mote.linearScale on arg0/this
+Verse.SubEffecter_DrifterEmote|MakeMote|Verse.TargetInfo;System.Int32|SharedObjectWrite|2|-1|SharedObjectWrite:Mote.exactPosition on Unknown
+Verse.MoteThrown|SetVelocity|System.Single;System.Single|SharedObjectWrite|2|-1|SharedObjectWrite:MoteThrown.velocity on arg0/this
+Verse.SubEffecter_CameraShake|DoShake|Verse.TargetInfo|UnsafeApi|2|-1|UnsafeApi:Sound
+Verse.SubEffecter_SoundTriggered|SubTrigger|Verse.TargetInfo;Verse.TargetInfo;System.Int32;System.Boolean|UnsafeApi|2|-1|UnsafeApi:Sound
+Verse.SubEffecter_Sprayer|MakeMote|Verse.TargetInfo;Verse.TargetInfo;System.Int32|SharedObjectWrite|8|-1|SharedObjectWrite:SubEffecter_Sprayer.lastOffset on arg0/this ;; SharedObjectWrite:Mote.exactPosition on Field ;; SharedObjectWrite:Mote.instanceColor on Field ;; SharedObjectWrite:Mote.curvedScale on Field
+Verse.MoteAttachLink|UpdateDrawPos||SharedObjectWrite|2|-1|SharedObjectWrite:MoteAttachLink.lastDrawPosInt on arg0/this
+Verse.MoteDualAttached|Attach|Verse.TargetInfo;Verse.TargetInfo;UnityEngine.Vector3;UnityEngine.Vector3|SharedObjectWrite|4|-1|SharedObjectWrite:Mote.link1 on arg0/this ;; SharedObjectWrite:MoteDualAttached.link2 on arg0/this
+Verse.DefMap`2[[Verse.WorkTypeDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]|.ctor||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on Field
+Verse.DefMap`2[[Verse.WorkTypeDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]|SetAll|System.Int32|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.set_Item on Field
+Verse.DefMap`2[[Verse.WorkTypeDef, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]|set_Item|Verse.WorkTypeDef;System.Int32|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.set_Item on Field
+Verse.AI.JobQueue|RemoveAllWorkType|Verse.Pawn;Verse.WorkTypeDef;System.Boolean|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.set_Item on Field ;; SharedCollectionMutation:List`1.RemoveAll on Field
+Verse.AI.PawnPath|ReleaseToPool||SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Clear on Field
+Verse.PawnPathPool|ReturnPath|Verse.AI.PawnPath|SharedCollectionMutation|2|-1|SharedCollectionMutation:Stack`1.Push on Field
+Verse.AI.Pawn_MindState|Reset|System.Boolean;System.Boolean;System.Boolean|SharedObjectWrite|8|-1|SharedObjectWrite:Pawn_MindState.forcedGotoPosition on arg0/this ;; SharedObjectWrite:Pawn_MindState.lastAttackedTarget on arg0/this ;; SharedCollectionMutation:Dictionary`2.Clear on Field ;; SharedObjectWrite:initobj on arg0/this
+Verse.PriorityWork|Clear||SharedObjectWrite|2|-1|SharedObjectWrite:PriorityWork.prioritizedCell on arg0/this
+Verse.AI.Group.JobSyncTracker|Notify_PawnJobDone|Verse.Pawn;System.String;System.String;Verse.ILoadReferenceable;Verse.AI.JobCondition|SharedCollectionMutation|2|-1|SharedCollectionMutation:HashSet`1.Remove on Field
+Verse.Reachability|CanReach|Verse.IntVec3;Verse.LocalTargetInfo;Verse.AI.PathEndMode;Verse.TraverseParms|SharedObjectWrite|8|-1|SharedObjectWrite:Reachability.reachedIndex on arg0/this ;; SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:List`1.Add on Field ;; SharedCollectionMutation:Queue`1.Clear on Field
+Verse.Region|DangerFor|Verse.Pawn|SharedCollectionMutation|4|-1|SharedCollectionMutation:Dictionary`2.Clear on Field ;; SharedCollectionMutation:Dictionary`2.set_Item on Field
+Verse.AI.TouchPathEndModeUtility|AddAllowedAdjacentRegions|Verse.LocalTargetInfo;Verse.TraverseParms;Verse.Map;System.Collections.Generic.List`1[[Verse.Region, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.Add on arg3
+Verse.GenList|RemoveDuplicates|System.Collections.Generic.List`1[[Verse.Region, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];System.Func`3[[Verse.Region, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[Verse.Region, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]|SharedCollectionMutation|2|-1|SharedCollectionMutation:List`1.RemoveAt on arg0/this
+Verse.Reachability|DetermineStartRegions|Verse.IntVec3|SharedCollectionMutation|4|-1|SharedCollectionMutation:List`1.Clear on Field ;; SharedCollectionMutation:List`1.Add on Field
+Verse.Reachability|QueueNewOpenRegion|Verse.Region|SharedCollectionMutation|4|-1|SharedCollectionMutation:Queue`1.Enqueue on Field ;; SharedObjectWrite:Reachability.numRegionsOpened on arg0/this
+Verse.FloodFiller|FloodFill|Verse.IntVec3;System.Predicate`1[[Verse.IntVec3, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]];System.Func`3[[Verse.IntVec3, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]];System.Int32;System.Boolean;System.Collections.Generic.IEnumerable`1[[Verse.IntVec3, Assembly-CSharp, Version=1.7.9790.38077, Culture=neutral, PublicKeyToken=null]]|SharedCollectionMutation|8|-1|SharedCollectionMutation:Queue`1.Clear on Field ;; SharedCollectionMutation:List`1.Add on Field ;; SharedCollectionMutation:Queue`1.Enqueue on Field ;; SharedCollectionMutation:Queue`1.Dequeue on Field
+Verse.ReachabilityCache|AddCachedResult|Verse.District;Verse.District;Verse.TraverseParms;System.Boolean|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Add on Field
+Verse.Reachability|CheckRegionBasedReachability|Verse.TraverseParms|SharedCollectionMutation|2|-1|SharedCollectionMutation:Queue`1.Dequeue on Field
+Verse.AI.Group.PsychicRitual|TryMessagePawnLost|Verse.Pawn;Verse.TaggedString|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
+RimWorld.GameComponent_PsychicRitualManager|ClearCooldown|RimWorld.PsychicRitualDef|SharedCollectionMutation|2|-1|SharedCollectionMutation:Dictionary`2.Remove on Field
+Verse.AI.Group.PsychicRitual|CancelPsychicRitual|Verse.TaggedString|UnsafeApi|2|-1|UnsafeApi:UI Messages.Message
