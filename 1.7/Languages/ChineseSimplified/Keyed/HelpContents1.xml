@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HelpTextGCWP>清理 World Pawns
+
+立即执行 RimWorld 1.7 当前版本自带的 WorldPawnGC。修复版不再使用 RuntimeGC 旧版自制的人物保留关系图，因此任务、DLC、人物关系、远行队、Pawn 来源等关键引用会按照当前 1.6 原版的 GC 安全规则保留。
+
+使用任何清理功能前，仍建议备份重要存档。</HelpTextGCWP>
+</LanguageData>

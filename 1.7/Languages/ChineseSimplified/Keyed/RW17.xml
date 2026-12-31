@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RGC17_TabDescription>RuntimeGC 1.7 修复版。使用修改游戏数据的清理操作前请备份存档。</RGC17_TabDescription>
+  <RGC17_MemoryTip>托管对象内存估计：{0} MiB
+上次 GC 的堆大小：{1} MiB
+上次 GC 的已提交内存：{2} MiB
+进程驻留内存：{3} MiB
+这些指标相互重叠，不可相加；不测量显存。</RGC17_MemoryTip>
+  <RGC17_MonitorTip>进度条显示托管对象内存估计，不是进程总内存。提示还显示上次 GC 的堆大小、已提交内存，以及可取得的进程驻留内存。这些指标相互重叠，不可相加。采样不会强制垃圾回收。</RGC17_MonitorTip>
+  <RGC17_RangeLabel>托管内存条范围 (MiB)</RGC17_RangeLabel>
+  <RGC17_IntervalTip>按实际经过的时间刷新，不受游戏速度或界面帧数影响。高频调试采样本身也可能增加开销。</RGC17_IntervalTip>
+  <RGC17_CustomInterval>约 {0} 秒</RGC17_CustomInterval>
+  <RGC17_Frozen>调试：冻结刷新</RGC17_Frozen>
+  <RGC17_GCHelp>手动托管 GC 可能造成游戏停顿。常规清理执行全代阻塞回收；按需深度清理仅在历史内存压力或碎片达到阈值时请求强力压缩。诊断不强制 GC。不保证内存下降或帧率提高。不自动强制 GC，不裁剪原生资源。</RGC17_GCHelp>
+  <RGC17_GCResult>托管 GC 完成：托管内存估计 {0} → {1} MiB；GC 调用耗时 {2} 毫秒。这不代表进程实际释放的内存。</RGC17_GCResult>
+  <RGC17_WorldHelp>手动运行当前原版 WorldPawnGC，由游戏判断必须保留的人物。不能保证所有第三方模组引用均受到保护。清理前请备份存档。</RGC17_WorldHelp>
+  <RGC17_ActionFailed>RuntimeGC：操作失败或不可用。请查看日志；游戏数据可能已发生部分修改。</RGC17_ActionFailed>
+</LanguageData>

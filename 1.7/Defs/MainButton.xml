@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <MainButtonDef>
+    <defName>RGC_UI</defName>
+    <label>RuntimeGC</label>
+    <description>RuntimeGC 1.7 repair and cleanup tools</description>
+    <tabWindowClass>RuntimeGC.UserInterface</tabWindowClass>
+    <workerClass>RuntimeGC.MainButtonWorker_RuntimeGC</workerClass>
+    <order>177</order>
+    <!--<defaultHotKey>F12</defaultHotKey>-->
+    <validWithoutMap>true</validWithoutMap>
+  </MainButtonDef>
+</Defs>

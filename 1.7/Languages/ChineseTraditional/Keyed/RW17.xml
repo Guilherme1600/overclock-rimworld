@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RGC17_TabDescription>RuntimeGC 1.7 修復版。使用修改遊戲資料的清理操作前請備份存檔。</RGC17_TabDescription>
+  <RGC17_MemoryTip>受控物件記憶體估計：{0} MiB
+上次 GC 的堆積大小：{1} MiB
+上次 GC 的已認可記憶體：{2} MiB
+處理程序常駐記憶體：{3} MiB
+這些指標互相重疊，不可相加；不測量顯示記憶體。</RGC17_MemoryTip>
+  <RGC17_MonitorTip>進度條顯示受控物件記憶體估計，不是處理程序總記憶體。提示另顯示上次 GC 的堆積及已認可記憶體，以及可取得的處理程序常駐記憶體。這些指標互相重疊，不可相加。取樣不會強制垃圾回收。</RGC17_MonitorTip>
+  <RGC17_RangeLabel>受控記憶體條範圍 (MiB)</RGC17_RangeLabel>
+  <RGC17_IntervalTip>按實際經過時間重新整理，不受遊戲速度或介面幀數影響。高頻除錯取樣本身也可能增加開銷。</RGC17_IntervalTip>
+  <RGC17_CustomInterval>約 {0} 秒</RGC17_CustomInterval>
+  <RGC17_Frozen>除錯：凍結更新</RGC17_Frozen>
+  <RGC17_GCHelp>手動託管 GC 可能造成遊戲停頓。常規清理執行全代阻塞回收；按需深度清理僅在歷史記憶體壓力或碎片達到閾值時請求強力壓縮。診斷不強制 GC。不保證記憶體下降或幀率提高。不自動強制 GC，不裁剪原生資源。</RGC17_GCHelp>
+  <RGC17_GCResult>受控 GC 完成：受控記憶體估計 {0} → {1} MiB；GC 呼叫耗時 {2} 毫秒。這不代表處理程序實際釋放的記憶體。</RGC17_GCResult>
+  <RGC17_WorldHelp>手動執行目前原版 WorldPawnGC，由遊戲判斷必須保留的人物。不保證所有第三方模組引用都受保護。清理前請備份存檔。</RGC17_WorldHelp>
+  <RGC17_ActionFailed>RuntimeGC：操作失敗或不可用。請查看日誌；遊戲資料可能已部分修改。</RGC17_ActionFailed>
+</LanguageData>

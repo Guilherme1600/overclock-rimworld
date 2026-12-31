@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HelpTextGCWP>Clean Up: World Pawns
+
+Runs RimWorld 1.7's current WorldPawnGC immediately. The fixed build no longer uses RuntimeGC's older custom pawn-retention graph, so quest, DLC, relationship, caravan, pawn-source and other critical references are protected by the same rules used by the current game.
+
+Back up important saves before using any cleanup tool.</HelpTextGCWP>
+</LanguageData>

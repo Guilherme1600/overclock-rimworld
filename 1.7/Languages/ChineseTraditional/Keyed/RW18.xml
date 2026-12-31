@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RGC18_Normal>一般受控記憶體清理</RGC18_Normal>
+  <RGC18_Adaptive>按需深度記憶體清理</RGC18_Adaptive>
+  <RGC18_Confirm>此手動操作可能造成遊戲停頓。若最近的 GC 統計顯示記憶體壓力或碎片較高，將要求強力壓縮 GC，否則使用一般 GC。不主動刪除遊戲資料。繼續？</RGC18_Confirm>
+  <RGC18_Diagnostics>記憶體診斷（不強制 GC）</RGC18_Diagnostics>
+  <RGC18_NativeReport>將 Waylith 詳細報告寫入本機日誌</RGC18_NativeReport>
+  <RGC18_Cooldown>距上次手動 GC 不足30秒，暫不執行按需深度清理。</RGC18_Cooldown>
+  <RGC18_ModeDeep>強力壓縮 GC</RGC18_ModeDeep>
+  <RGC18_ModeNormal>一般 GC</RGC18_ModeNormal>
+  <RGC18_LohPrior>執行階段或其他模組已有大型物件堆積壓縮要求</RGC18_LohPrior>
+  <RGC18_LohRequested>已明確要求一次大型物件堆積壓縮</RGC18_LohRequested>
+  <RGC18_LohNone>本模組未明確要求大型物件堆積壓縮</RGC18_LohNone>
+  <RGC18_Result>模式：{0}
+大型物件堆積：{1}
+GC 已認可記憶體 (MiB)：{2} → {3}
+GC 碎片 (MiB)：{4} → {5}
+處理程序常駐記憶體 (MiB)：{6} → {7}
+GC 統計來自已完成的回收，各指標不可相加。實際壓縮由執行階段決定。</RGC18_Result>
+  <RGC18_Tip>上次 GC 碎片：{0} MiB
+上次 GC 記憶體負載 / 高負載閾值：{1}</RGC18_Tip>
+  <RGC18_Detail>上次 GC 碎片：{0} MiB
+上次 GC 負載 / 高負載閾值：{1}
+上次 GC 可用記憶體：{2} MiB
+最近全代 GC 堆積：{3} MiB；碎片：{4} MiB
+大型物件堆積：{5} MiB；碎片：{6} MiB
+固定物件堆積：{7} MiB
+目前按需方案：{8}
+以上為歷史統計，不是即時系統記憶體壓力。判斷閾值為保守經驗值。</RGC18_Detail>
+  <RGC18_ReportWritten>Waylith 報告已寫入本機遊戲日誌，可能包含本機路徑，分享前請檢查。</RGC18_ReportWritten>
+</LanguageData>

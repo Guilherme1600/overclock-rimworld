@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RGC18_Normal>Normal managed GC</RGC18_Normal>
+  <RGC18_Adaptive>Adaptive deep GC</RGC18_Adaptive>
+  <RGC18_Confirm>This manual action may stall the game. If the latest GC statistics indicate high memory pressure or fragmentation, request aggressive compacting GC; otherwise use normal GC. No game data is explicitly deleted. Continue?</RGC18_Confirm>
+  <RGC18_Diagnostics>Memory diagnostics (no forced GC)</RGC18_Diagnostics>
+  <RGC18_NativeReport>Write detailed Waylith report to local log</RGC18_NativeReport>
+  <RGC18_Cooldown>Wait 30 seconds after the previous manual GC before requesting adaptive GC.</RGC18_Cooldown>
+  <RGC18_ModeDeep>Aggressive compacting GC</RGC18_ModeDeep>
+  <RGC18_ModeNormal>Normal GC</RGC18_ModeNormal>
+  <RGC18_LohPrior>Existing runtime/other-mod LOH request</RGC18_LohPrior>
+  <RGC18_LohRequested>Explicit one-shot LOH compaction requested</RGC18_LohRequested>
+  <RGC18_LohNone>No explicit LOH request by this mod</RGC18_LohNone>
+  <RGC18_Result>Mode: {0}
+LOH: {1}
+GC committed (MiB): {2} → {3}
+GC fragmentation (MiB): {4} → {5}
+Process resident (MiB): {6} → {7}
+GC statistics describe completed collections; overlapping values, not additive. Actual compaction is chosen by the CLR.</RGC18_Result>
+  <RGC18_Tip>Last GC fragmentation: {0} MiB
+Last GC memory load / high-load threshold: {1}</RGC18_Tip>
+  <RGC18_Detail>Last GC fragmentation: {0} MiB
+Last GC load / high-load threshold: {1}
+GC available memory at last collection: {2} MiB
+Last full GC heap: {3} MiB; fragmentation: {4} MiB
+LOH: {5} MiB; fragmentation: {6} MiB
+Pinned heap: {7} MiB
+Adaptive plan now: {8}
+Historical measurements, not live OS pressure. Thresholds are conservative heuristics.</RGC18_Detail>
+  <RGC18_ReportWritten>Waylith report written to the local game log. It may contain local paths; review before sharing.</RGC18_ReportWritten>
+</LanguageData>

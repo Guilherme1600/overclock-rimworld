@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RGC17_TabDescription>RuntimeGC 1.7 Fixed. Back up your save before using cleanup actions that modify game data.</RGC17_TabDescription>
+  <RGC17_MemoryTip>Managed objects (estimate): {0} MiB
+GC heap at last collection: {1} MiB
+GC committed at last collection: {2} MiB
+Process resident memory: {3} MiB
+These overlap; do not add them. GPU memory is not measured.</RGC17_MemoryTip>
+  <RGC17_MonitorTip>The bar shows the estimated size of managed objects, not total process RAM. The tooltip also shows last-collection GC heap/committed statistics and process resident memory (when available). The measurements overlap and are not additive. No forced collection is performed when sampling.</RGC17_MonitorTip>
+  <RGC17_RangeLabel>Managed memory bar (MiB)</RGC17_RangeLabel>
+  <RGC17_IntervalTip>Refresh interval uses real elapsed time, independent of game speed and UI frames. Frequent debug sampling may itself add overhead.</RGC17_IntervalTip>
+  <RGC17_CustomInterval>~{0}s</RGC17_CustomInterval>
+  <RGC17_Frozen>Dev: Frozen</RGC17_Frozen>
+  <RGC17_GCHelp>Manual managed GC can stall the game. Normal GC uses full blocking collection; adaptive GC uses aggressive compaction only when historical pressure or fragmentation warrants it. Diagnostics do not force GC. No guaranteed RAM or FPS improvement. No automatic GC or native resource trimming.</RGC17_GCHelp>
+  <RGC17_GCResult>Managed GC finished: estimated managed memory {0} → {1} MiB; GC call {2} ms. This is not a measurement of process RAM savings.</RGC17_GCResult>
+  <RGC17_WorldHelp>Runs the current vanilla WorldPawnGC manually. The game determines which pawns must be retained. Mod-specific references are not guaranteed to be protected. Back up your save before cleanup.</RGC17_WorldHelp>
+  <RGC17_ActionFailed>RuntimeGC: action failed or was unavailable. Check the log; game data may have been partially modified.</RGC17_ActionFailed>
+</LanguageData>

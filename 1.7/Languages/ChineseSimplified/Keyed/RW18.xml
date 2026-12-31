@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RGC18_Normal>常规托管内存清理</RGC18_Normal>
+  <RGC18_Adaptive>按需深度内存清理</RGC18_Adaptive>
+  <RGC18_Confirm>此手动操作可能造成游戏停顿。若最近的 GC 统计表明内存压力或碎片较高，将请求强力压缩 GC，否则使用常规 GC。不主动删除游戏数据。继续？</RGC18_Confirm>
+  <RGC18_Diagnostics>内存诊断（不强制 GC）</RGC18_Diagnostics>
+  <RGC18_NativeReport>将 Waylith 详细报告写入本地日志</RGC18_NativeReport>
+  <RGC18_Cooldown>距上次手动 GC 不足30秒，暂不执行按需深度清理。</RGC18_Cooldown>
+  <RGC18_ModeDeep>强力压缩 GC</RGC18_ModeDeep>
+  <RGC18_ModeNormal>常规 GC</RGC18_ModeNormal>
+  <RGC18_LohPrior>运行时或其他模组已有大对象堆压缩请求</RGC18_LohPrior>
+  <RGC18_LohRequested>已显式请求一次大对象堆压缩</RGC18_LohRequested>
+  <RGC18_LohNone>本模组未显式请求大对象堆压缩</RGC18_LohNone>
+  <RGC18_Result>模式：{0}
+大对象堆：{1}
+GC 已提交内存 (MiB)：{2} → {3}
+GC 碎片 (MiB)：{4} → {5}
+进程驻留内存 (MiB)：{6} → {7}
+GC 统计来自已完成的回收，各指标不可相加。实际压缩由运行时决定。</RGC18_Result>
+  <RGC18_Tip>上次 GC 碎片：{0} MiB
+上次 GC 内存负载 / 高负载阈值：{1}</RGC18_Tip>
+  <RGC18_Detail>上次 GC 碎片：{0} MiB
+上次 GC 负载 / 高负载阈值：{1}
+上次 GC 可用内存：{2} MiB
+最近全代 GC 堆：{3} MiB；碎片：{4} MiB
+大对象堆：{5} MiB；碎片：{6} MiB
+固定对象堆：{7} MiB
+当前按需方案：{8}
+以上为历史统计，不是实时系统内存压力。判断阈值为保守经验值。</RGC18_Detail>
+  <RGC18_ReportWritten>Waylith 报告已写入本地游戏日志，可能包含本地路径，分享前请检查。</RGC18_ReportWritten>
+</LanguageData>
